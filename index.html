@@ -234,7 +234,7 @@
 
   <!-- Password pop-up for the Guardian One case study -->
   <style>
-  #lock-modal { border:1px solid rgba(255,255,255,0.12); border-radius:12px; background:#17171b; color:#ededf0; padding:32px; width:min(420px, calc(100vw - 48px)); box-shadow:0 24px 60px rgba(0,0,0,0.5); font-family:inherit; }
+  #lock-modal { position:fixed; inset:0; margin:auto; height:fit-content; max-height:calc(100vh - 48px); overflow:auto; border:1px solid rgba(255,255,255,0.12); border-radius:12px; background:#17171b; color:#ededf0; padding:32px; width:min(420px, calc(100vw - 48px)); box-shadow:0 24px 60px rgba(0,0,0,0.5); font-family:inherit; }
   #lock-modal::backdrop { background:rgba(0,0,0,0.6); backdrop-filter:blur(6px); }
   #lock-modal .lm-close { position:absolute; top:12px; right:14px; background:none; border:0; color:#9a9aa5; font-size:22px; cursor:pointer; }
   #lock-modal .lm-eyebrow { color:#5b7cfa; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; font-weight:600; }
