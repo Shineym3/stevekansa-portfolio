@@ -32,7 +32,7 @@
       <p class="hero-sub">Head of UX &amp; Sr. UX Manager with 11+ years building B2B SaaS platforms, AI-powered workflows, and design systems from 0→1.</p>
       <div class="hero-meta">
         <span>📍 Atlanta, GA (Remote)</span>
-        <span>✦ TS/SCI Clearance (Active)</span>
+        <span>✦ TS/SCI Eligible</span>
         <span>✦ <a href="mailto:stkansa@gmail.com">stkansa@gmail.com</a></span>
       </div>
     </div>
@@ -46,9 +46,24 @@
 
       <div class="case-grid">
 
-        <a href="case-studies/smarter-bookings.html" class="case-card">
+        <a href="case-studies/guardian-one.html" class="case-card" data-locked="guardian-one">
           <div class="card-left">
             <div class="card-num">01</div>
+            <div class="card-title">Guardian One: One Designer, Two Audiences 🔒</div>
+            <div class="card-desc">Solo designer on a U.S. Space Force personnel platform. Won over a tough stakeholder, ran the user interviews, split one confusing site into IL2 and IL5 versions, and got the whole enterprise onto a new design tool. Password protected.</div>
+            <div class="card-tags">
+              <span class="tag">Defense/Gov</span>
+              <span class="tag">User Research</span>
+              <span class="tag">Stakeholder Buy-In</span>
+              <span class="tag">Mobile + Web</span>
+            </div>
+          </div>
+          <div class="card-arrow">↗</div>
+        </a>
+
+        <a href="case-studies/smarter-bookings.html" class="case-card">
+          <div class="card-left">
+            <div class="card-num">02</div>
             <div class="card-title">Smarter Bookings: AI-Powered UX for Corporate Events</div>
             <div class="card-desc">Led product design at a pre-seed AI startup, taking a B2C events planning platform from concept to live MVP in 90 days. Reduced event planning time by 70%+.</div>
             <div class="card-tags">
@@ -64,7 +79,7 @@
 
         <a href="case-studies/awarding.html" class="case-card">
           <div class="card-left">
-            <div class="card-num">02</div>
+            <div class="card-num">03</div>
             <div class="card-title">Winning Buy-In With User Evidence: Awarding +65% Retention</div>
             <div class="card-desc">Redesigned Arkestro's most business-critical workflow after a single user quote revealed a fundamental problem. Boosted engagement from 55% to 74% and increased retention by 65%.</div>
             <div class="card-tags">
@@ -79,7 +94,7 @@
 
         <a href="case-studies/component-pricing.html" class="case-card">
           <div class="card-left">
-            <div class="card-num">03</div>
+            <div class="card-num">04</div>
             <div class="card-title">Component Pricing: Comparing Apples to Apples</div>
             <div class="card-desc">Pushed back on pressure to ship fast, ran discovery first, and increased feature applicability from 4% to 40% — while building stronger relationships with enterprise customers.</div>
             <div class="card-tags">
@@ -94,7 +109,7 @@
 
         <a href="case-studies/inventory-management.html" class="case-card">
           <div class="card-left">
-            <div class="card-num">04</div>
+            <div class="card-num">05</div>
             <div class="card-title">Inventory Management: From "Ugh" to "Oh Wow!"</div>
             <div class="card-desc">Inherited a struggling Home Depot project, challenged the MVP definition, switched design systems, and delivered 98% data accuracy and 90% faster development times.</div>
             <div class="card-tags">
@@ -109,7 +124,7 @@
 
         <a href="case-studies/vehicle-rentals.html" class="case-card">
           <div class="card-left">
-            <div class="card-num">05</div>
+            <div class="card-num">06</div>
             <div class="card-title">Vehicle Rentals: Support Reimagined</div>
             <div class="card-desc">Scoped and solved a fleet management problem for Home Depot and partner Element — saving 38 minutes per maintenance instance and adding $6,000 in revenue per vehicle per year.</div>
             <div class="card-tags">
@@ -124,7 +139,7 @@
 
         <a href="case-studies/how-to-build-ux-team.html" class="case-card">
           <div class="card-left">
-            <div class="card-num">06</div>
+            <div class="card-num">07</div>
             <div class="card-title">Building a UX Team at a Startup</div>
             <div class="card-desc">Built Arkestro's UX practice from zero — design system, research infrastructure, developer workflows, and technical writing standards — shifting the company from hunches to evidence.</div>
             <div class="card-tags">
@@ -155,7 +170,7 @@
             <li>Tied UX strategy directly to retention, engagement and revenue</li>
             <li>Enabled products to scale with clarity, speed and momentum</li>
           </ul>
-          <p>I specialize in transforming new and existing design teams into strategic drivers of product value. As a two-time founding UX designer, I've built multidisciplinary teams from the ground up in SaaS environments. My goal is to develop a collaborative environment across design, research, and technical writing, aligning user experience with measurable business outcomes and enabling the product to scale with clarity and momentum. Most recently, I've brought that same rigor to defense tech — serving as UX Engineer on Guardian One, a U.S. Space Force personnel platform, under an active TS/SCI clearance.</p>
+          <p>I specialize in transforming new and existing design teams into strategic drivers of product value. As a two-time founding UX designer, I've built multidisciplinary teams from the ground up in SaaS environments. My goal is to develop a collaborative environment across design, research, and technical writing, aligning user experience with measurable business outcomes and enabling the product to scale with clarity and momentum. Most recently, I've brought that same rigor to defense tech — serving as UX Engineer on Guardian One, a U.S. Space Force personnel platform, and I'm currently TS/SCI eligible.</p>
           <p>
             <a href="https://www.linkedin.com/in/steve-kansa-12b8a84/" target="_blank" rel="noopener">LinkedIn ↗</a>
             &nbsp;&nbsp;|&nbsp;&nbsp;
@@ -216,5 +231,78 @@
     </div>
   </footer>
 
+
+  <!-- Password pop-up for the Guardian One case study -->
+  <style>
+  #lock-modal { border:1px solid rgba(255,255,255,0.12); border-radius:12px; background:#17171b; color:#ededf0; padding:32px; width:min(420px, calc(100vw - 48px)); box-shadow:0 24px 60px rgba(0,0,0,0.5); font-family:inherit; }
+  #lock-modal::backdrop { background:rgba(0,0,0,0.6); backdrop-filter:blur(6px); }
+  #lock-modal .lm-close { position:absolute; top:12px; right:14px; background:none; border:0; color:#9a9aa5; font-size:22px; cursor:pointer; }
+  #lock-modal .lm-eyebrow { color:#5b7cfa; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; font-weight:600; }
+  #lock-modal h2 { font-size:24px; line-height:1.2; margin:10px 0 8px; }
+  #lock-modal p { color:#9a9aa5; font-size:15px; margin:0 0 20px; }
+  #lock-modal label { display:block; font-size:13px; color:#9a9aa5; margin-bottom:6px; }
+  #lock-modal input { width:100%; box-sizing:border-box; padding:12px 14px; border-radius:8px; border:1px solid rgba(255,255,255,0.15); background:#0e0e10; color:#ededf0; font-size:16px; }
+  #lock-modal input:focus { outline:2px solid #5b7cfa; outline-offset:1px; }
+  #lock-modal .lm-go { margin-top:14px; width:100%; padding:12px; border:0; border-radius:8px; background:#5b7cfa; color:#fff; font-size:16px; font-weight:600; cursor:pointer; }
+  #lock-modal .lm-go:disabled { opacity:0.6; cursor:wait; }
+  #lock-modal .lm-err { color:#ff8a8a; font-size:14px; min-height:22px; margin-top:10px; }
+</style>
+
+<dialog id="lock-modal" aria-labelledby="lm-title">
+  <form id="lm-form" autocomplete="off">
+    <button type="button" class="lm-close" aria-label="Close">×</button>
+    <div class="lm-eyebrow">Defense Tech · Protected</div>
+    <h2 id="lm-title">Guardian One case study</h2>
+    <p>This one's password protected because of the defense work involved. Enter the password I gave you to take a look.</p>
+    <label for="lm-pw">Password</label>
+    <input id="lm-pw" type="password" required>
+    <button class="lm-go" type="submit">View case study</button>
+    <div class="lm-err" role="alert"></div>
+  </form>
+</dialog>
+
+<script>
+(() => {
+  const modal = document.getElementById('lock-modal');
+  const form = document.getElementById('lm-form');
+  const input = document.getElementById('lm-pw');
+  const err = modal.querySelector('.lm-err');
+  const go = modal.querySelector('.lm-go');
+  let target = null;
+
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  async function check(url, pw) {
+    const html = await (await fetch(url)).text();
+    const m = html.match(/const P = (\{.*?\});/);
+    const P = JSON.parse(m[1]);
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({name:'PBKDF2', salt:b64(P.salt), iterations:P.iter, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+    await crypto.subtle.decrypt({name:'AES-GCM', iv:b64(P.iv)}, key, b64(P.data)); // throws if wrong
+  }
+
+  document.querySelectorAll('a[data-locked]').forEach(a => a.addEventListener('click', ev => {
+    try { if (sessionStorage.getItem('g1pw')) return; } catch (_) {}
+    ev.preventDefault();
+    target = a.getAttribute('href');
+    err.textContent = ''; input.value = '';
+    modal.showModal(); input.focus();
+  }));
+
+  modal.querySelector('.lm-close').addEventListener('click', () => modal.close());
+
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    go.disabled = true; err.textContent = '';
+    try {
+      await check(target, input.value);
+      try { sessionStorage.setItem('g1pw', input.value); } catch (_) {}
+      window.location.href = target;
+    } catch (_) {
+      err.textContent = 'That password is incorrect.';
+      go.disabled = false;
+    }
+  });
+})();
+</script>
 </body>
 </html>
